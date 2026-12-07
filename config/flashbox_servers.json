@@ -1,0 +1,3945 @@
+{
+ "version": 1,
+ "updated": "2026-12-07",
+ "note": "FlashBox server directory. Each entry: url (required), name (optional). Optional: kind (autoindex|h5ai|jellyfin|emby|cms|flixhub|softin) to skip auto-detection.",
+ "servers": [
+  {
+   "url": "http://10.1.1.1",
+   "name": "BOT-TOLA Cyber Net"
+  },
+  {
+   "url": "http://10.1.1.1/Data",
+   "name": "Bot-Tola Cyber (Ftpmedia.Net) Net"
+  },
+  {
+   "url": "http://10.10.10.10",
+   "name": "Creativait Net"
+  },
+  {
+   "url": "http://10.10.10.10:8080"
+  },
+  {
+   "url": "http://10.100.100.10",
+   "name": "One Net Communications Limited (Showtime)"
+  },
+  {
+   "url": "http://10.100.100.12",
+   "name": "One Net Communications Limited (Showtime)"
+  },
+  {
+   "url": "http://10.100.100.13",
+   "name": "One Net Communications Limited (Showtime)"
+  },
+  {
+   "url": "http://10.100.100.14"
+  },
+  {
+   "url": "http://10.100.100.2",
+   "name": "Ekushe Net"
+  },
+  {
+   "url": "http://10.100.100.2:8096",
+   "name": "Ekushe Net"
+  },
+  {
+   "url": "http://10.16.100.202/ftps10",
+   "name": "Icc Communication Limited"
+  },
+  {
+   "url": "http://10.16.100.206/ftps3",
+   "name": "Icc Communication Limited"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d1"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d10"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d3"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d4"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d5"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d6"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d7"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d8"
+  },
+  {
+   "url": "http://10.16.100.241/ftps3d9"
+  },
+  {
+   "url": "http://10.16.100.244",
+   "name": "Icc"
+  },
+  {
+   "url": "http://10.16.100.245/ftps2d1"
+  },
+  {
+   "url": "http://10.16.100.245/ftps2d2"
+  },
+  {
+   "url": "http://10.16.100.245/ftps2d3"
+  },
+  {
+   "url": "http://10.16.100.245/ftps2d4"
+  },
+  {
+   "url": "http://10.16.100.246/ftps4d1"
+  },
+  {
+   "url": "http://10.16.100.246/ftps4d2"
+  },
+  {
+   "url": "http://10.16.100.246/ftps4d3"
+  },
+  {
+   "url": "http://10.16.100.246/ftps4d4"
+  },
+  {
+   "url": "http://10.16.100.248/ftps6d1"
+  },
+  {
+   "url": "http://10.16.100.248/ftps6d2"
+  },
+  {
+   "url": "http://10.16.100.248/ftps6d3"
+  },
+  {
+   "url": "http://10.16.100.248/ftps6d4"
+  },
+  {
+   "url": "http://10.16.100.248/ftps6d5"
+  },
+  {
+   "url": "http://10.16.100.250/ftps10d2"
+  },
+  {
+   "url": "http://10.16.100.251/ftps11d1"
+  },
+  {
+   "url": "http://10.16.100.251/ftps11d2"
+  },
+  {
+   "url": "http://10.20.30.40",
+   "name": "Bas Network"
+  },
+  {
+   "url": "http://10.20.30.40:8096"
+  },
+  {
+   "url": "http://10.233.233.12"
+  },
+  {
+   "url": "http://10.254.254.18"
+  },
+  {
+   "url": "http://10.28.22.2",
+   "name": "Info Internet Service"
+  },
+  {
+   "url": "http://100.100.100.100",
+   "name": "Net Cafe"
+  },
+  {
+   "url": "http://103.102.253.25"
+  },
+  {
+   "url": "http://103.102.253.250"
+  },
+  {
+   "url": "http://103.102.27.17"
+  },
+  {
+   "url": "http://103.102.27.170"
+  },
+  {
+   "url": "http://103.102.27.172"
+  },
+  {
+   "url": "http://103.103.239.66",
+   "name": "ABCMovies"
+  },
+  {
+   "url": "http://103.106.238.74"
+  },
+  {
+   "url": "http://103.106.238.74/Data"
+  },
+  {
+   "url": "http://103.106.238.74:80/Data",
+   "name": "Carnival Internet (Nagordola)"
+  },
+  {
+   "url": "http://103.106.238.74:80/Data4",
+   "name": "Carnival Internet (Nagordola)"
+  },
+  {
+   "url": "http://103.106.59.226:8096",
+   "name": "AjobNet"
+  },
+  {
+   "url": "http://103.107.160.36",
+   "name": "Saltsync Limited"
+  },
+  {
+   "url": "http://103.107.160.37/FTP/Movies",
+   "name": "Saltsync Limited"
+  },
+  {
+   "url": "http://103.107.160.37/FTP/TVSeries",
+   "name": "Saltsync Limited"
+  },
+  {
+   "url": "http://103.109.56.11"
+  },
+  {
+   "url": "http://103.109.56.114",
+   "name": "Skynet Chowmuhani"
+  },
+  {
+   "url": "http://103.109.56.115",
+   "name": "Skynet Chowmuhani"
+  },
+  {
+   "url": "http://103.110.126.146:8000",
+   "name": "Ifra Network"
+  },
+  {
+   "url": "http://103.112.206.1"
+  },
+  {
+   "url": "http://103.112.63.21",
+   "name": "Barnalinet"
+  },
+  {
+   "url": "http://103.113.16.46",
+   "name": "GC Global"
+  },
+  {
+   "url": "http://103.113.16.46/Data",
+   "name": "Global Communication"
+  },
+  {
+   "url": "http://103.113.224.68"
+  },
+  {
+   "url": "http://103.115.253.254",
+   "name": "Star Internet"
+  },
+  {
+   "url": "http://103.115.253.254/Data",
+   "name": "Star Internet"
+  },
+  {
+   "url": "http://103.115.82.254",
+   "name": "Enjoy Network"
+  },
+  {
+   "url": "http://103.117.229.242",
+   "name": "Business Zone Limited"
+  },
+  {
+   "url": "http://103.117.229.242/Data",
+   "name": "Business Zone Limited"
+  },
+  {
+   "url": "http://103.117.231.22"
+  },
+  {
+   "url": "http://103.119.100.54"
+  },
+  {
+   "url": "http://103.120.165.196",
+   "name": "Discovery Internet"
+  },
+  {
+   "url": "http://103.126.12.226/allmovies.php"
+  },
+  {
+   "url": "http://103.132.187.18",
+   "name": "Skyinfo Online (Moviemaja)"
+  },
+  {
+   "url": "http://103.132.187.18/Data",
+   "name": "Skyinfo Online (Moviemaja)"
+  },
+  {
+   "url": "http://103.133.142.2"
+  },
+  {
+   "url": "http://103.133.142.2/ftp/Disk1/Software-E-Books"
+  },
+  {
+   "url": "http://103.133.142.2/ftp/disk7"
+  },
+  {
+   "url": "http://103.133.175.242/80",
+   "name": "Greetings Online"
+  },
+  {
+   "url": "http://103.133.175.242/80/wp-content",
+   "name": "Greetings Online"
+  },
+  {
+   "url": "http://103.135.134.226",
+   "name": "Alivenet Bogura FTP"
+  },
+  {
+   "url": "http://103.135.208.2",
+   "name": "iBox"
+  },
+  {
+   "url": "http://103.135.208.2/Data",
+   "name": "Icommunication Broadband (Ibox)"
+  },
+  {
+   "url": "http://103.136.200.246"
+  },
+  {
+   "url": "http://103.138.183.6"
+  },
+  {
+   "url": "http://103.14.129.246",
+   "name": "Tajpata"
+  },
+  {
+   "url": "http://103.14.129.246/data",
+   "name": "Tajpata"
+  },
+  {
+   "url": "http://103.14.26.22"
+  },
+  {
+   "url": "http://103.144.200.9",
+   "name": "N-Solution (Movie Mela)"
+  },
+  {
+   "url": "http://103.150.6.2"
+  },
+  {
+   "url": "http://103.151.118.10",
+   "name": "Itm And Communications"
+  },
+  {
+   "url": "http://103.152.18.18",
+   "name": "DashNet"
+  },
+  {
+   "url": "http://103.152.18.18/Data",
+   "name": "Deshnet Broadband"
+  },
+  {
+   "url": "http://103.153.175.254/NAS1",
+   "name": "Cogent Broadband (Khulnaflix)"
+  },
+  {
+   "url": "http://103.156.66.45",
+   "name": "Halum"
+  },
+  {
+   "url": "http://103.156.66.58/m4t1",
+   "name": "Halum"
+  },
+  {
+   "url": "http://103.166.41.253"
+  },
+  {
+   "url": "http://103.166.41.254"
+  },
+  {
+   "url": "http://103.17.181.43",
+   "name": "Vdomela"
+  },
+  {
+   "url": "http://103.170.204.84",
+   "name": "Circle Network"
+  },
+  {
+   "url": "http://103.195.1.50",
+   "name": "Seba IT"
+  },
+  {
+   "url": "http://103.195.1.50/Data",
+   "name": "Seba It"
+  },
+  {
+   "url": "http://103.199.155.150",
+   "name": "Speed Tech Online (Timenai)"
+  },
+  {
+   "url": "http://103.199.155.150/ftpdata",
+   "name": "Speed Tech Online (Timenai)"
+  },
+  {
+   "url": "http://103.2.226.208",
+   "name": "Small Screen"
+  },
+  {
+   "url": "http://103.200.36.24"
+  },
+  {
+   "url": "http://103.200.36.242"
+  },
+  {
+   "url": "http://103.200.36.250",
+   "name": "Skyview Online Limited (Timepassbd)"
+  },
+  {
+   "url": "http://103.203.93.2",
+   "name": "Ibccl"
+  },
+  {
+   "url": "http://103.203.94.1:8065",
+   "name": "Intepid Broadband Communication Company Limited"
+  },
+  {
+   "url": "http://103.204.211.51"
+  },
+  {
+   "url": "http://103.204.244.70",
+   "name": "Citycom Network (Citycloud)"
+  },
+  {
+   "url": "http://103.204.244.70/Data/Data",
+   "name": "Citycom Network (Citycloud)"
+  },
+  {
+   "url": "http://103.205.233.70",
+   "name": "Amarnet System (Dhakaftp)"
+  },
+  {
+   "url": "http://103.205.233.70/Data",
+   "name": "Amarnet System (Dhakaftp)"
+  },
+  {
+   "url": "http://103.214.156.1",
+   "name": "Satrong"
+  },
+  {
+   "url": "http://103.214.156.2"
+  },
+  {
+   "url": "http://103.214.200.94"
+  },
+  {
+   "url": "http://103.219.232.190",
+   "name": "Karsan Net"
+  },
+  {
+   "url": "http://103.222.20.150",
+   "name": "Explore Online"
+  },
+  {
+   "url": "http://103.222.20.150/ftpdata",
+   "name": "Explore Online"
+  },
+  {
+   "url": "http://103.229.18.142",
+   "name": "Bdix Ftp 2"
+  },
+  {
+   "url": "http://103.231.228.22"
+  },
+  {
+   "url": "http://103.237.37.181",
+   "name": "Antaranga Dot Com Limited (Dhakamovie)"
+  },
+  {
+   "url": "http://103.25.120.118",
+   "name": "Evolution"
+  },
+  {
+   "url": "http://103.251.247.147",
+   "name": "Rongdong"
+  },
+  {
+   "url": "http://103.29.127.14",
+   "name": "Radiant Communication & Zero Internet"
+  },
+  {
+   "url": "http://103.3.226.20"
+  },
+  {
+   "url": "http://103.3.226.208",
+   "name": "Smallscreen"
+  },
+  {
+   "url": "http://103.35.168.21"
+  },
+  {
+   "url": "http://103.43.148.68",
+   "name": "X-Press Technologies Limited (Naturalbd)"
+  },
+  {
+   "url": "http://103.49.168.10"
+  },
+  {
+   "url": "http://103.49.168.107",
+   "name": "Exord Online (E-Box Live)"
+  },
+  {
+   "url": "http://103.49.168.172"
+  },
+  {
+   "url": "http://103.56.6.6",
+   "name": "Nms Technologies Limited (Jhakkas.Live)"
+  },
+  {
+   "url": "http://103.56.6.6/Data",
+   "name": "Nms Technologies Limited (Jhakkas.Live)"
+  },
+  {
+   "url": "http://103.58.73.10",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://103.58.73.10:8096",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://103.58.73.13",
+   "name": "B Net"
+  },
+  {
+   "url": "http://103.58.73.6",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://103.58.73.7",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://103.58.73.8",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://103.58.73.9",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://103.70.140.14"
+  },
+  {
+   "url": "http://103.76.196.90",
+   "name": "Dnetbd"
+  },
+  {
+   "url": "http://103.77.188.2"
+  },
+  {
+   "url": "http://103.77.252.113",
+   "name": "One Net Communications Limited (Showtime)"
+  },
+  {
+   "url": "http://103.80.70.60",
+   "name": "S.S Ali & Co. Isp"
+  },
+  {
+   "url": "http://103.80.70.60/drive",
+   "name": "S.S Ali & Co. Isp"
+  },
+  {
+   "url": "http://103.81.104.98",
+   "name": "Sk Traders (Cinemabazer)"
+  },
+  {
+   "url": "http://103.81.104.98/DATA/NAS1",
+   "name": "Sk Traders (Cinemabazer)"
+  },
+  {
+   "url": "http://103.81.104.98/DATA/NAS1/Games"
+  },
+  {
+   "url": "http://103.82.8.194",
+   "name": "Fnfonline"
+  },
+  {
+   "url": "http://103.82.8.194/Data",
+   "name": "Fnfonline"
+  },
+  {
+   "url": "http://103.84.253.5"
+  },
+  {
+   "url": "http://103.85.160.7",
+   "name": "Netcode"
+  },
+  {
+   "url": "http://103.85.196.10"
+  },
+  {
+   "url": "http://103.85.197.10",
+   "name": "Info Internet Service"
+  },
+  {
+   "url": "http://103.85.235.25"
+  },
+  {
+   "url": "http://103.85.235.254",
+   "name": "Surzo Mama"
+  },
+  {
+   "url": "http://103.85.235.254/storage",
+   "name": "Sun Online (Surzomama)"
+  },
+  {
+   "url": "http://103.86.200.7"
+  },
+  {
+   "url": "http://103.87.212.46",
+   "name": "BAS network"
+  },
+  {
+   "url": "http://103.91.144.23"
+  },
+  {
+   "url": "http://103.91.144.230",
+   "name": "Unique Internet"
+  },
+  {
+   "url": "http://103.91.144.230/ftpdata",
+   "name": "Unique Internet"
+  },
+  {
+   "url": "http://103.91.53.248"
+  },
+  {
+   "url": "http://103.92.144.230",
+   "name": "Unique FTP"
+  },
+  {
+   "url": "http://103.92.213.55",
+   "name": "Winnerit"
+  },
+  {
+   "url": "http://103.92.213.55/Data",
+   "name": "Winnerit"
+  },
+  {
+   "url": "http://103.96.104.14",
+   "name": "Xplore Cyber & Net (Dhaka Movie Zone)"
+  },
+  {
+   "url": "http://103.96.104.14/d_drive",
+   "name": "Xplore Cyber & Net (Dhaka Movie Zone)"
+  },
+  {
+   "url": "http://103.96.36.115",
+   "name": "Zero 4 Communication"
+  },
+  {
+   "url": "http://11.11.11.11",
+   "name": "Citycom Network (Citycloud)"
+  },
+  {
+   "url": "http://11.11.11.2"
+  },
+  {
+   "url": "http://118.179.223.51",
+   "name": "Amberit"
+  },
+  {
+   "url": "http://12.1.1.1",
+   "name": "Barua Local"
+  },
+  {
+   "url": "http://12.1.1.2",
+   "name": "Pollyflix & Amrbd"
+  },
+  {
+   "url": "http://12.1.1.3",
+   "name": "Barua Cybernet"
+  },
+  {
+   "url": "http://12.1.1.3/flix",
+   "name": "Pollyflix & Amrbd"
+  },
+  {
+   "url": "http://12.12.12.4/xpmovie"
+  },
+  {
+   "url": "http://123.123.2.2"
+  },
+  {
+   "url": "http://124.6.236.254",
+   "name": "Bengal Broadband Limited (Free Media)"
+  },
+  {
+   "url": "http://124.6.236.254/ftpdata1",
+   "name": "Bengal Broadband Limited (Free Media)"
+  },
+  {
+   "url": "http://124.6.236.254:8080",
+   "name": "Bengal Broadband Limited (Free Media)"
+  },
+  {
+   "url": "http://144.48.110.190:8080",
+   "name": "CNet FTP"
+  },
+  {
+   "url": "http://146.196.48.10",
+   "name": "Taltola Net"
+  },
+  {
+   "url": "http://146.196.48.9",
+   "name": "Taltola Net"
+  },
+  {
+   "url": "http://15.1.1.1",
+   "name": "Circle Network Local"
+  },
+  {
+   "url": "http://15.1.1.10"
+  },
+  {
+   "url": "http://15.1.1.4",
+   "name": "Circle Network"
+  },
+  {
+   "url": "http://15.1.1.5",
+   "name": "Circle Network"
+  },
+  {
+   "url": "http://15.1.1.6"
+  },
+  {
+   "url": "http://15.20.20.20",
+   "name": "Elite Communication (Justmovie)"
+  },
+  {
+   "url": "http://160.202.146.220",
+   "name": "SparkleMovies"
+  },
+  {
+   "url": "http://162.12.215.254",
+   "name": "Jdix"
+  },
+  {
+   "url": "http://172.102.0.3",
+   "name": "Sylnet"
+  },
+  {
+   "url": "http://172.127.27.102",
+   "name": "Alive Network"
+  },
+  {
+   "url": "http://172.16.16.16",
+   "name": "Pcv Dot Net"
+  },
+  {
+   "url": "http://172.16.16.3",
+   "name": "U-Turn Broadband"
+  },
+  {
+   "url": "http://172.16.16.5",
+   "name": "U-Turn Broadband"
+  },
+  {
+   "url": "http://172.16.16.6",
+   "name": "U-Turn Broadband"
+  },
+  {
+   "url": "http://172.16.172.112"
+  },
+  {
+   "url": "http://172.16.29.28"
+  },
+  {
+   "url": "http://172.16.50.22"
+  },
+  {
+   "url": "http://172.16.50.5",
+   "name": "SAM Online Local 1 FTP"
+  },
+  {
+   "url": "http://172.16.50.6",
+   "name": "SAM Online Local 3 FTP"
+  },
+  {
+   "url": "http://172.16.50.7",
+   "name": "Sam Online"
+  },
+  {
+   "url": "http://172.16.50.9"
+  },
+  {
+   "url": "http://172.16.85.3"
+  },
+  {
+   "url": "http://172.17.17.14:82",
+   "name": "Ve Broadband Network"
+  },
+  {
+   "url": "http://172.17.17.17",
+   "name": "Doly It Corner"
+  },
+  {
+   "url": "http://172.17.17.19",
+   "name": "Ve Broadband Network"
+  },
+  {
+   "url": "http://172.17.172.242",
+   "name": "Freedownloadbd"
+  },
+  {
+   "url": "http://172.17.254.2",
+   "name": "Mc Broadband"
+  },
+  {
+   "url": "http://172.2.2.2",
+   "name": "F4 Internet Solutions"
+  },
+  {
+   "url": "http://172.2.2.2:80"
+  },
+  {
+   "url": "http://172.20.0.19"
+  },
+  {
+   "url": "http://172.20.0.20"
+  },
+  {
+   "url": "http://172.20.1.1"
+  },
+  {
+   "url": "http://172.22.22.100",
+   "name": "Mazeda Network"
+  },
+  {
+   "url": "http://172.22.22.101",
+   "name": "Majeda Download"
+  },
+  {
+   "url": "http://172.22.22.101/home"
+  },
+  {
+   "url": "http://172.22.22.105:8096",
+   "name": "Mazeda Network"
+  },
+  {
+   "url": "http://172.27.100.3",
+   "name": "Dit Net"
+  },
+  {
+   "url": "http://172.27.27.1",
+   "name": "Starplex"
+  },
+  {
+   "url": "http://172.27.27.1/data",
+   "name": "Stargate Communications Limited (Starplexbd)"
+  },
+  {
+   "url": "http://172.27.27.124/s1d1",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.244/2TB1",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.245/2TB1",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.248/2TB1",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.250/2TB1",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.251/2TB2",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.252/2TB2",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.26//2TB4",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.27:8080"
+  },
+  {
+   "url": "http://172.27.27.3"
+  },
+  {
+   "url": "http://172.27.27.83",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.84",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "http://172.27.27.85"
+  },
+  {
+   "url": "http://172.30.2.14"
+  },
+  {
+   "url": "http://172.31.31.31"
+  },
+  {
+   "url": "http://172.50.50.8"
+  },
+  {
+   "url": "http://175.41.46.16"
+  },
+  {
+   "url": "http://192.168.100.16",
+   "name": "Intrepid Internet"
+  },
+  {
+   "url": "http://192.168.100.16:8096",
+   "name": "Intrepid Internet"
+  },
+  {
+   "url": "http://192.168.100.2"
+  },
+  {
+   "url": "http://192.168.100.5/fastnet",
+   "name": "Fastnet Online"
+  },
+  {
+   "url": "http://192.168.120.2"
+  },
+  {
+   "url": "http://192.168.25.5:32400/web/index.html"
+  },
+  {
+   "url": "http://192.168.77.1"
+  },
+  {
+   "url": "http://202.4.96.121",
+   "name": "Amberit"
+  },
+  {
+   "url": "http://202.94.164.102",
+   "name": "Ons"
+  },
+  {
+   "url": "http://203.190.8.210",
+   "name": "Hilsabd Broadband Network"
+  },
+  {
+   "url": "http://203.83.177.225",
+   "name": "Citech Movies"
+  },
+  {
+   "url": "http://203.96.191.70",
+   "name": "Extreme Net"
+  },
+  {
+   "url": "http://203.96.191.70/Data",
+   "name": "Extreme Net"
+  },
+  {
+   "url": "http://220.152.114.214",
+   "name": "Asma Broadband Network"
+  },
+  {
+   "url": "http://220.158.235.24"
+  },
+  {
+   "url": "http://30.30.30.30"
+  },
+  {
+   "url": "http://3netbd.com",
+   "name": "3Net"
+  },
+  {
+   "url": "http://43.246.200.82:8081",
+   "name": "Earth Zone Internet"
+  },
+  {
+   "url": "http://43.246.200.82:8082",
+   "name": "Sherpur Network"
+  },
+  {
+   "url": "http://45.118.247.178",
+   "name": "Mahir Net"
+  },
+  {
+   "url": "http://45.118.247.178:8096",
+   "name": "Mahir Net"
+  },
+  {
+   "url": "http://45.120.114.222",
+   "name": "Bdix Ftp 1"
+  },
+  {
+   "url": "http://45.120.114.222/HDD5/English%20Movies"
+  },
+  {
+   "url": "http://45.123.41.54",
+   "name": "Radisson Technologies (Flixhub)"
+  },
+  {
+   "url": "http://45.123.41.54/Data",
+   "name": "Radisson Technologies (Flixhub)"
+  },
+  {
+   "url": "http://45.127.244.3:81"
+  },
+  {
+   "url": "http://45.250.20.19",
+   "name": "Talmuri Local FTP"
+  },
+  {
+   "url": "http://45.45.45.45",
+   "name": "Wetube Network"
+  },
+  {
+   "url": "http://59.152.101.198",
+   "name": "Race Online Limited (Moviedom & Moviehaat)"
+  },
+  {
+   "url": "http://59.152.96.75",
+   "name": "Movie City"
+  },
+  {
+   "url": "http://59.152.96.75/citynet71"
+  },
+  {
+   "url": "http://59.153.100.77"
+  },
+  {
+   "url": "http://7.7.7.7"
+  },
+  {
+   "url": "http://abcflixbd.com",
+   "name": "Empowering Net (Abcmovies)"
+  },
+  {
+   "url": "http://abcmoviesbd.com",
+   "name": "Empowering Net (Abcmovies)"
+  },
+  {
+   "url": "http://abistation.net"
+  },
+  {
+   "url": "http://akkadukka.com",
+   "name": "Akkadukka"
+  },
+  {
+   "url": "http://akkadukka.com:8096",
+   "name": "Akkadukka"
+  },
+  {
+   "url": "http://aknetworksbd.com",
+   "name": "Aknetworks"
+  },
+  {
+   "url": "http://aktube.live",
+   "name": "Aknetworks"
+  },
+  {
+   "url": "http://alphamediazone.com"
+  },
+  {
+   "url": "http://alphamediazone.com/moviedom",
+   "name": "Alpha Streaming"
+  },
+  {
+   "url": "http://amaderftp.net",
+   "name": "Amader Net Add Communication"
+  },
+  {
+   "url": "http://amarnetsystem.com",
+   "name": "Amarnet System (Dhakaftp)"
+  },
+  {
+   "url": "http://anthousebd.net"
+  },
+  {
+   "url": "http://arishabd.net",
+   "name": "Arisha Net"
+  },
+  {
+   "url": "http://asiancommunicationbd.com",
+   "name": "Asian Communication"
+  },
+  {
+   "url": "http://asianftp.com",
+   "name": "Asian Communication"
+  },
+  {
+   "url": "http://asmabroadbandnetwork.com",
+   "name": "Asma Broadband Network"
+  },
+  {
+   "url": "http://banglaflix.com.bd",
+   "name": "Bangla Flix"
+  },
+  {
+   "url": "http://bciptv.net"
+  },
+  {
+   "url": "http://bd-networks.com",
+   "name": "Bd Networks (Movieboxbd)"
+  },
+  {
+   "url": "http://bdbroadband.com/ftp",
+   "name": "BD Broadband"
+  },
+  {
+   "url": "http://bdcineplex.com",
+   "name": "Business Zone Limited"
+  },
+  {
+   "url": "http://bdiptv.com",
+   "name": "Bdip Tv"
+  },
+  {
+   "url": "http://bdiptv.net"
+  },
+  {
+   "url": "http://bdiptv.stream"
+  },
+  {
+   "url": "http://bdix.hitechisp.com",
+   "name": "Hitech Online"
+  },
+  {
+   "url": "http://bdix.itcnbd.com",
+   "name": "It Connection"
+  },
+  {
+   "url": "http://bdix.mtbsl.com/server.php",
+   "name": "Mtbsl"
+  },
+  {
+   "url": "http://bdixtv.info"
+  },
+  {
+   "url": "http://bdlan.net",
+   "name": "BD Lan"
+  },
+  {
+   "url": "http://bdmovie24.net"
+  },
+  {
+   "url": "http://bdmovies.net",
+   "name": "Cloudone Internet"
+  },
+  {
+   "url": "http://bdplex.net",
+   "name": "bdplex"
+  },
+  {
+   "url": "http://beeflix.biz",
+   "name": "Beeflix"
+  },
+  {
+   "url": "http://binodonmela.net",
+   "name": "BinodonMela"
+  },
+  {
+   "url": "http://bitflixbd.com"
+  },
+  {
+   "url": "http://blurays2u.smiledotnet.xyz",
+   "name": "Brisk Systems Internet"
+  },
+  {
+   "url": "http://bmitbd.com",
+   "name": "Bmit"
+  },
+  {
+   "url": "http://bokasoka.net",
+   "name": "Cogent Broadband (Khulnaflix)"
+  },
+  {
+   "url": "http://bokasoka.net/NAS1",
+   "name": "Cogent Broadband (Khulnaflix)"
+  },
+  {
+   "url": "http://bokasoka.net:8080"
+  },
+  {
+   "url": "http://bossbd.live",
+   "name": "Bossbd"
+  },
+  {
+   "url": "http://c1live.com"
+  },
+  {
+   "url": "http://candybd.net",
+   "name": "CandyBD"
+  },
+  {
+   "url": "http://candybd.net/upload/source/movies",
+   "name": "Planet 3 Communication (Candybd)"
+  },
+  {
+   "url": "http://cdn.bossbd.net",
+   "name": "Bossbd"
+  },
+  {
+   "url": "http://cdn.linkftp.com",
+   "name": "Link Technologies"
+  },
+  {
+   "url": "http://cdn.mangogamers.com/Mango%20Gamers"
+  },
+  {
+   "url": "http://cdn.midiplex.net",
+   "name": "Midiplex"
+  },
+  {
+   "url": "http://cdn.roarmediazone.com",
+   "name": "RoarZone FTP"
+  },
+  {
+   "url": "http://cdn.roarzone.info",
+   "name": "RoarZone (Boss BD)"
+  },
+  {
+   "url": "http://cdn.s-flix.live",
+   "name": "Frc Broadband Internet"
+  },
+  {
+   "url": "http://cdn1.bossbd.net",
+   "name": "Bossbd"
+  },
+  {
+   "url": "http://cdn2.bossbd.net",
+   "name": "Boss BD FTP"
+  },
+  {
+   "url": "http://cdn2.moviehaat.net:8080/Upload",
+   "name": "Race Online Limited (Moviedom & Moviehaat)"
+  },
+  {
+   "url": "http://cdn2.radiantbd.com",
+   "name": "Radiant Communication & Zero Internet"
+  },
+  {
+   "url": "http://cds1.discoveryftp.net",
+   "name": "Discovery Internet"
+  },
+  {
+   "url": "http://cds2.discoveryftp.net",
+   "name": "Discovery Internet"
+  },
+  {
+   "url": "http://cds3.discoveryftp.net",
+   "name": "Discovery Internet"
+  },
+  {
+   "url": "http://chayachobi.net",
+   "name": "Chaya Chobi"
+  },
+  {
+   "url": "http://cineflixbd.xyz",
+   "name": "Chocolate Broadband"
+  },
+  {
+   "url": "http://cineflixbd.xyz/my-movie-plex"
+  },
+  {
+   "url": "http://cinemabazar.net",
+   "name": "Cinema Bazar"
+  },
+  {
+   "url": "http://cinemabazar.net/DATA/NAS1",
+   "name": "Sk Traders (Cinemabazer)"
+  },
+  {
+   "url": "http://cinemacity.live",
+   "name": "Rainbow Networks"
+  },
+  {
+   "url": "http://circleftp.net",
+   "name": "Circle Network"
+  },
+  {
+   "url": "http://citech.net"
+  },
+  {
+   "url": "http://citycloudbd.com"
+  },
+  {
+   "url": "http://citynetbd.com",
+   "name": "Citynet"
+  },
+  {
+   "url": "http://cloudone.com.bd",
+   "name": "Cloudone Internet"
+  },
+  {
+   "url": "http://cnc.net.bd",
+   "name": "C&C Communication"
+  },
+  {
+   "url": "http://cns.net.bd",
+   "name": "Crescent Network Service"
+  },
+  {
+   "url": "http://come2speed.com",
+   "name": "Speed Tech Online (Timenai)"
+  },
+  {
+   "url": "http://content2.binodonmela.net",
+   "name": "Amberit"
+  },
+  {
+   "url": "http://crazyctg.com",
+   "name": "Crazy CTG"
+  },
+  {
+   "url": "http://creativait.net",
+   "name": "Creativait Net"
+  },
+  {
+   "url": "http://ctgfun.com",
+   "name": "CTG Fun"
+  },
+  {
+   "url": "http://ctghall.com"
+  },
+  {
+   "url": "http://ctgmovies.com",
+   "name": "CTG Movies"
+  },
+  {
+   "url": "http://ctgoz.com",
+   "name": "Zeroone Online (Ctgoz)"
+  },
+  {
+   "url": "http://ctgstream.com",
+   "name": "CTG Stream"
+  },
+  {
+   "url": "http://ctgtv.live"
+  },
+  {
+   "url": "http://data.kenecolor.com"
+  },
+  {
+   "url": "http://db1.movieboxbd.com/RDMS",
+   "name": "Movie Box FTP"
+  },
+  {
+   "url": "http://dekhvhai.com"
+  },
+  {
+   "url": "http://deshonlinebd.com",
+   "name": "Deshonlinebd"
+  },
+  {
+   "url": "http://dflix.discoveryftp.net",
+   "name": "Discovery Internet"
+  },
+  {
+   "url": "http://dflix.discoveryftp.net/m"
+  },
+  {
+   "url": "http://dflix.live",
+   "name": "Dflix"
+  },
+  {
+   "url": "http://dhakaftp.com",
+   "name": "Amarnet System (Dhakaftp)"
+  },
+  {
+   "url": "http://dhakaftp.com/Data",
+   "name": "Amarnet System (Dhakaftp)"
+  },
+  {
+   "url": "http://dhakaiptv.com",
+   "name": "Dhaka Download"
+  },
+  {
+   "url": "http://dhakamovie.com",
+   "name": "Dhaka Movie"
+  },
+  {
+   "url": "http://dhakamovietube.com/tube",
+   "name": "Dhaka Movie Tube"
+  },
+  {
+   "url": "http://digbazi.net",
+   "name": "S.S Ali & Co. Isp"
+  },
+  {
+   "url": "http://digbazi.net/drive",
+   "name": "S.S Ali & Co. Isp"
+  },
+  {
+   "url": "http://diginetbd.net",
+   "name": "Diginet Internet"
+  },
+  {
+   "url": "http://discoveryftp.net",
+   "name": "Discovery Internet"
+  },
+  {
+   "url": "http://dl.bitnetbd.com",
+   "name": "Bit Net FTP"
+  },
+  {
+   "url": "http://dlnsbd.net",
+   "name": "Dl Network Services"
+  },
+  {
+   "url": "http://download.ectlink.com",
+   "name": "Ectlink"
+  },
+  {
+   "url": "http://downloads.geniousnet.com",
+   "name": "Genious Net"
+  },
+  {
+   "url": "http://dugdugilive.com"
+  },
+  {
+   "url": "http://em.dfnbd.net:81"
+  },
+  {
+   "url": "http://emby.circleftp.net"
+  },
+  {
+   "url": "http://emby.circleftp.net:8096",
+   "name": "Circle Network"
+  },
+  {
+   "url": "http://emby.rangdhanu.live",
+   "name": "Rangdhanu Live"
+  },
+  {
+   "url": "http://evolutionnet.info",
+   "name": "Evolution"
+  },
+  {
+   "url": "http://evonetbd.com",
+   "name": "Evolution Net"
+  },
+  {
+   "url": "http://exploreonlinebd.net",
+   "name": "Explore Online"
+  },
+  {
+   "url": "http://extremenetbd.com",
+   "name": "Extreme Net"
+  },
+  {
+   "url": "http://ezisbd.com",
+   "name": "Earth Zone Internet"
+  },
+  {
+   "url": "http://f4cineplex.myftp.org",
+   "name": "F4 Internet Solutions"
+  },
+  {
+   "url": "http://fcnetbd.net",
+   "name": "Friends Cable Net"
+  },
+  {
+   "url": "http://fiberx.me",
+   "name": "Fiberx"
+  },
+  {
+   "url": "http://file.khulnaflix.net",
+   "name": "Cogent Broadband (Khulnaflix)"
+  },
+  {
+   "url": "http://file.tajpata.com",
+   "name": "Tajpata"
+  },
+  {
+   "url": "http://fileninja.net"
+  },
+  {
+   "url": "http://fileserver.ebox.live",
+   "name": "EBox FTP"
+  },
+  {
+   "url": "http://filmguro.site",
+   "name": "Filmguro"
+  },
+  {
+   "url": "http://flashnetbd.com",
+   "name": "Flashnet"
+  },
+  {
+   "url": "http://flixhub.net",
+   "name": "Radisson Technologies (Flixhub)"
+  },
+  {
+   "url": "http://flixhub.net/Data",
+   "name": "Radisson Technologies (Flixhub)"
+  },
+  {
+   "url": "http://fn-bd.com",
+   "name": "Future.Net (Moviemela)"
+  },
+  {
+   "url": "http://focusflix.com/ftp"
+  },
+  {
+   "url": "http://fs.amrbd.com",
+   "name": "Pollyflix & Amrbd"
+  },
+  {
+   "url": "http://fs.ebox.live",
+   "name": "EBox FS"
+  },
+  {
+   "url": "http://fs.evillagectg.com",
+   "name": "E-Village CTG"
+  },
+  {
+   "url": "http://fs.evonetbd.com",
+   "name": "Evolution Net FTP"
+  },
+  {
+   "url": "http://fs.hasikhushi.net"
+  },
+  {
+   "url": "http://fs.moviemela.live:8096"
+  },
+  {
+   "url": "http://fs.nbox.live",
+   "name": "Novus Network"
+  },
+  {
+   "url": "http://fs.rangdhanu.live",
+   "name": "Rangdhanu Live"
+  },
+  {
+   "url": "http://fs.rangdhanu.live/FTP1"
+  },
+  {
+   "url": "http://fs.satrong.live",
+   "name": "Satrong"
+  },
+  {
+   "url": "http://fs1.dflix.live",
+   "name": "Dot Internet"
+  },
+  {
+   "url": "http://fs1.mebd.net",
+   "name": "Nms Technologies Limited (Jhakkas.Live)"
+  },
+  {
+   "url": "http://fs2.amrbd.com",
+   "name": "Pollyflix & Amrbd"
+  },
+  {
+   "url": "http://fs2.ebox.live"
+  },
+  {
+   "url": "http://ftp.alphamediazone.com",
+   "name": "Alpha Media Zone"
+  },
+  {
+   "url": "http://ftp.com.bd",
+   "name": "Fastway"
+  },
+  {
+   "url": "http://ftp.daffodilnet.com",
+   "name": "Daffodil Internet"
+  },
+  {
+   "url": "http://ftp.mcnbd.com",
+   "name": "Millennium Computers & Network"
+  },
+  {
+   "url": "http://ftp.midiplexhd.com"
+  },
+  {
+   "url": "http://ftp.sonybd.com"
+  },
+  {
+   "url": "http://ftp.timepassbd.live",
+   "name": "Timepass FTP"
+  },
+  {
+   "url": "http://ftp1.aliflailabd.com"
+  },
+  {
+   "url": "http://ftp1.circleftp.net"
+  },
+  {
+   "url": "http://ftp2.circleftp.net",
+   "name": "Circle FTP 2"
+  },
+  {
+   "url": "http://ftp3.circleftp.net"
+  },
+  {
+   "url": "http://ftp4.circleftp.net",
+   "name": "Circle Network"
+  },
+  {
+   "url": "http://ftpbd.com",
+   "name": "Ftp Bd"
+  },
+  {
+   "url": "http://ftpbd.net",
+   "name": "FTP BD Net"
+  },
+  {
+   "url": "http://ftpmovieserver.com"
+  },
+  {
+   "url": "http://ftpweb.mazedanetworks.net",
+   "name": "Mazeda Network"
+  },
+  {
+   "url": "http://fun.mcnbd.com",
+   "name": "Millennium Computers & Network"
+  },
+  {
+   "url": "http://funtime.com.bd",
+   "name": "Skynet Chowmuhani"
+  },
+  {
+   "url": "http://funtimebd.com",
+   "name": "Reign Ict (Funtimebd)"
+  },
+  {
+   "url": "http://fz.moviemela.live:8096"
+  },
+  {
+   "url": "http://ghatailonline.net",
+   "name": "Ghatail Online"
+  },
+  {
+   "url": "http://globalcommunicationbd.com",
+   "name": "Global Communication"
+  },
+  {
+   "url": "http://gpisp.net",
+   "name": "Gpisp"
+  },
+  {
+   "url": "http://greetingsonlinebd.com",
+   "name": "Greetings Online"
+  },
+  {
+   "url": "http://halum.net",
+   "name": "Halum"
+  },
+  {
+   "url": "http://hd.circleftp.net",
+   "name": "Circle HD"
+  },
+  {
+   "url": "http://hdtv.rangdhanu.live"
+  },
+  {
+   "url": "http://hostxy.com",
+   "name": "Host Xy"
+  },
+  {
+   "url": "http://ibds.net.bd",
+   "name": "Infobd24 Systems"
+  },
+  {
+   "url": "http://iboxbd.live"
+  },
+  {
+   "url": "http://iboxbd.online",
+   "name": "Icommunication Broadband (Ibox)"
+  },
+  {
+   "url": "http://iboxbd.online/Data",
+   "name": "Icommunication Broadband (Ibox)"
+  },
+  {
+   "url": "http://icc.smiledotnet.xyz"
+  },
+  {
+   "url": "http://ihub.live",
+   "name": "iHub Movie"
+  },
+  {
+   "url": "http://imonlineisp.net",
+   "name": "Im Online"
+  },
+  {
+   "url": "http://inoxbd.com",
+   "name": "Inox Net Communication"
+  },
+  {
+   "url": "http://iptv.itcnbd.com"
+  },
+  {
+   "url": "http://iptv.ksnetworkbd.com"
+  },
+  {
+   "url": "http://iptv.mcnbd.com"
+  },
+  {
+   "url": "http://itbasebd.net"
+  },
+  {
+   "url": "http://jakianetbd.com",
+   "name": "Jakia Net"
+  },
+  {
+   "url": "http://jhakkas.live",
+   "name": "Nms Technologies Limited (Jhakkas.Live)"
+  },
+  {
+   "url": "http://jhakkas.live/Data",
+   "name": "Nms Technologies Limited (Jhakkas.Live)"
+  },
+  {
+   "url": "http://justmovie.live"
+  },
+  {
+   "url": "http://kaat.pw",
+   "name": "Saltsync Limited"
+  },
+  {
+   "url": "http://kalponik.net.bd",
+   "name": "Kalponik"
+  },
+  {
+   "url": "http://karsannet.com",
+   "name": "Karsan Net"
+  },
+  {
+   "url": "http://kawsarit.com"
+  },
+  {
+   "url": "http://khulna.bid"
+  },
+  {
+   "url": "http://khulnaflix.net",
+   "name": "Cogent Broadband (Khulnaflix)"
+  },
+  {
+   "url": "http://khulnaplex.net",
+   "name": "Khulna Plex"
+  },
+  {
+   "url": "http://khulnaplex.net/Data",
+   "name": "Daulatpur Online (Khulnaplex)"
+  },
+  {
+   "url": "http://khulnatv.live"
+  },
+  {
+   "url": "http://lalbatte.net",
+   "name": "Red Network"
+  },
+  {
+   "url": "http://leadtechnologybd.com",
+   "name": "Leadtechnology"
+  },
+  {
+   "url": "http://live.bdlan.net"
+  },
+  {
+   "url": "http://live.ctgoz.com"
+  },
+  {
+   "url": "http://live.moviebazar.net"
+  },
+  {
+   "url": "http://livetv.mirpur.online"
+  },
+  {
+   "url": "http://livetv.php"
+  },
+  {
+   "url": "http://mahirbd.com",
+   "name": "Mahir Net"
+  },
+  {
+   "url": "http://mars.bolbd.net",
+   "name": "Mars BolBD"
+  },
+  {
+   "url": "http://mathanosto.top",
+   "name": "Mathanosto"
+  },
+  {
+   "url": "http://mathanosto.top/Data",
+   "name": "Mathanosto"
+  },
+  {
+   "url": "http://mcbroadbandbd.com",
+   "name": "Mc Broadband"
+  },
+  {
+   "url": "http://mcplexbangla.com"
+  },
+  {
+   "url": "http://media.ctgfun.com",
+   "name": "Digital Dot Net (Ctgmovies)"
+  },
+  {
+   "url": "http://media.dfnbd.net",
+   "name": "DFN Media"
+  },
+  {
+   "url": "http://media.dnfbd.net",
+   "name": "Dnf Bd"
+  },
+  {
+   "url": "http://media.ftpbd.net"
+  },
+  {
+   "url": "http://media.ftpbd.net:8096",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://media.furiousnet.net",
+   "name": "Furious Internet"
+  },
+  {
+   "url": "http://media.netmatrixbd.com",
+   "name": "Net Matrix"
+  },
+  {
+   "url": "http://media.radiantbd.com",
+   "name": "Radiant Communication & Zero Internet"
+  },
+  {
+   "url": "http://media.unique24.net",
+   "name": "Unique24 Dot Net"
+  },
+  {
+   "url": "http://media.xenialbb.net"
+  },
+  {
+   "url": "http://media.zerointernet.net",
+   "name": "Radiant Communication & Zero Internet"
+  },
+  {
+   "url": "http://medialink24.net",
+   "name": "MediaLink24"
+  },
+  {
+   "url": "http://megaflix.tv",
+   "name": "Sunlit Network"
+  },
+  {
+   "url": "http://metromedia.digital",
+   "name": "Chittagong Online Limited"
+  },
+  {
+   "url": "http://micnbd.com",
+   "name": "Micn"
+  },
+  {
+   "url": "http://midiplex.net",
+   "name": "Midiplex"
+  },
+  {
+   "url": "http://mirpurnetbd.com",
+   "name": "Mirpur Net"
+  },
+  {
+   "url": "http://movie.basnetbd.com",
+   "name": "Bas Network"
+  },
+  {
+   "url": "http://movie.moviedom.live",
+   "name": "Race Online Limited (Moviedom & Moviehaat)"
+  },
+  {
+   "url": "http://movie.moviedom.live/Data",
+   "name": "Race Online Limited (Moviedom & Moviehaat)"
+  },
+  {
+   "url": "http://movie.msmonlinebd.com"
+  },
+  {
+   "url": "http://movie.sambd.net"
+  },
+  {
+   "url": "http://movie.sambd.net:8096",
+   "name": "Sam Online"
+  },
+  {
+   "url": "http://movie.smartnetltd.com",
+   "name": "Smartnet"
+  },
+  {
+   "url": "http://moviebazar.net",
+   "name": "City Online Limited (Ibdplex)"
+  },
+  {
+   "url": "http://movieboxbd.com",
+   "name": "Movie Box BD"
+  },
+  {
+   "url": "http://moviedom.live",
+   "name": "Race Online Limited (Moviedom & Moviehaat)"
+  },
+  {
+   "url": "http://moviehaat.net",
+   "name": "Movie Haat"
+  },
+  {
+   "url": "http://moviehaat.net/index.php"
+  },
+  {
+   "url": "http://moviemaja.net",
+   "name": "Skyinfo Online (Moviemaja)"
+  },
+  {
+   "url": "http://moviemaja.net/Data",
+   "name": "Skyinfo Online (Moviemaja)"
+  },
+  {
+   "url": "http://moviemela.xyz",
+   "name": "N-Solution (Movie Mela)"
+  },
+  {
+   "url": "http://movies.discoveryftp.net"
+  },
+  {
+   "url": "http://movies.fnfonlinebd.com",
+   "name": "Fnfonline"
+  },
+  {
+   "url": "http://movies.kloud.com.bd",
+   "name": "Kloud Technologies Limited"
+  },
+  {
+   "url": "http://mtbsl.com",
+   "name": "Mtbsl"
+  },
+  {
+   "url": "http://mtub.bdfun.club",
+   "name": "MTube"
+  },
+  {
+   "url": "http://mtube.bdfun.club"
+  },
+  {
+   "url": "http://mtv.sports.bdfun.club"
+  },
+  {
+   "url": "http://mwmbd.com"
+  },
+  {
+   "url": "http://mybdix.com",
+   "name": "My BDIX"
+  },
+  {
+   "url": "http://mybdplex.com",
+   "name": "Mybdplex"
+  },
+  {
+   "url": "http://mymoviebazar.net",
+   "name": "Media Online (Moviebazer)"
+  },
+  {
+   "url": "http://mymoviebazar.net/Data",
+   "name": "Media Online (Moviebazer)"
+  },
+  {
+   "url": "http://nagordola.live"
+  },
+  {
+   "url": "http://nbox.live",
+   "name": "Novus Network"
+  },
+  {
+   "url": "http://nedasabd.net",
+   "name": "Nedasa Broadband"
+  },
+  {
+   "url": "http://neefit.net",
+   "name": "Neef It"
+  },
+  {
+   "url": "http://netcode.live/netcodemedia",
+   "name": "Netcode"
+  },
+  {
+   "url": "http://nettig.net",
+   "name": "Nettig Internet"
+  },
+  {
+   "url": "http://new.circleftp.net",
+   "name": "Circle Network"
+  },
+  {
+   "url": "http://new.naturalbd.com"
+  },
+  {
+   "url": "http://nms-bd.com",
+   "name": "Nms Technologies Limited (Jhakkas.Live)"
+  },
+  {
+   "url": "http://nowhdtime.com.bd",
+   "name": "Now Hd Time"
+  },
+  {
+   "url": "http://nsolution.com.bd",
+   "name": "N-Solution (Movie Mela)"
+  },
+  {
+   "url": "http://ok4tv.net"
+  },
+  {
+   "url": "http://old.circleftp.net",
+   "name": "Circle Network"
+  },
+  {
+   "url": "http://osthir.net",
+   "name": "Osthir Net"
+  },
+  {
+   "url": "http://pandaclubbd.com",
+   "name": "Pandaclubbd"
+  },
+  {
+   "url": "http://patalpuri.com"
+  },
+  {
+   "url": "http://play.ebox.live",
+   "name": "Exord Online (E-Box Live)"
+  },
+  {
+   "url": "http://play.linkftp.com",
+   "name": "Link Technologies"
+  },
+  {
+   "url": "http://play.nbox.live",
+   "name": "Novus Network"
+  },
+  {
+   "url": "http://play.s-flix.live",
+   "name": "Frc Broadband Internet"
+  },
+  {
+   "url": "http://plexbd.net",
+   "name": "Extreme Net"
+  },
+  {
+   "url": "http://plexbd.net/Data",
+   "name": "Extreme Net"
+  },
+  {
+   "url": "http://plus.tv.rangdhanu.live"
+  },
+  {
+   "url": "http://plusbox.tv"
+  },
+  {
+   "url": "http://plusnetbd.com",
+   "name": "Plusnetbd"
+  },
+  {
+   "url": "http://pollyflix.com",
+   "name": "Pollyflix & Amrbd"
+  },
+  {
+   "url": "http://portal.worldbd.net"
+  },
+  {
+   "url": "http://projapoti.live"
+  },
+  {
+   "url": "http://quickonlineftp.com",
+   "name": "Quick Online"
+  },
+  {
+   "url": "http://rahulenterprise.net"
+  },
+  {
+   "url": "http://rawshanarainternet.com",
+   "name": "Rawshanara Internet"
+  },
+  {
+   "url": "http://roarmediazone.com"
+  },
+  {
+   "url": "http://romsnetwork.com",
+   "name": "Roms Network"
+  },
+  {
+   "url": "http://s-flix.live",
+   "name": "Frc Broadband Internet"
+  },
+  {
+   "url": "http://sbnetworkbd.com",
+   "name": "Sbnetwork"
+  },
+  {
+   "url": "http://server1.ftpbd.net",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://server1.ftpbd.net/FTP-1",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://server2.ftpbd.net",
+   "name": "FTP BD Index"
+  },
+  {
+   "url": "http://server2.ftpbd.net/FTP-2",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://server3.ftpbd.net",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://server3.ftpbd.net/FTP-3",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://server4.ftpbd.net",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://server4.ftpbd.net/FTP-4",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://server5.ftpbd.net",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://server5.ftpbd.net/FTP-5",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://serverbd247.com",
+   "name": "Serverbd247"
+  },
+  {
+   "url": "http://sg-cdn.ihub.live:8787/download/games",
+   "name": "Inspire Broadband (Ihub)"
+  },
+  {
+   "url": "http://sisbdisp.com",
+   "name": "Star Internet"
+  },
+  {
+   "url": "http://skynet.com.bd/FTP"
+  },
+  {
+   "url": "http://skyviewonlineltd.com",
+   "name": "Skyview Online Limited (Timepassbd)"
+  },
+  {
+   "url": "http://smartbox.digital"
+  },
+  {
+   "url": "http://smartonlinebd.com",
+   "name": "Smartonline"
+  },
+  {
+   "url": "http://smiledotnet.xyz",
+   "name": "Brisk Systems Internet"
+  },
+  {
+   "url": "http://smileit.xyz",
+   "name": "Smile It & Broadband Service"
+  },
+  {
+   "url": "http://smileplex.net:8096/web/home.html",
+   "name": "SmilePlex"
+  },
+  {
+   "url": "http://speed2000bd.com",
+   "name": "Speed Net Communication"
+  },
+  {
+   "url": "http://speed4you.net",
+   "name": "Speednet Khulna"
+  },
+  {
+   "url": "http://spidercommunicationbd.com"
+  },
+  {
+   "url": "http://starflixbd.com"
+  },
+  {
+   "url": "http://starplexbd.com",
+   "name": "Stargate Communications Limited (Starplexbd)"
+  },
+  {
+   "url": "http://starplexbd.com/data",
+   "name": "Stargate Communications Limited (Starplexbd)"
+  },
+  {
+   "url": "http://streaming.xiddigital.com"
+  },
+  {
+   "url": "http://sunlit.tv",
+   "name": "Sunlit Network"
+  },
+  {
+   "url": "http://sunplex.net",
+   "name": "SunPlex"
+  },
+  {
+   "url": "http://supernetsenbag.com",
+   "name": "Supernet"
+  },
+  {
+   "url": "http://swapnonetwork.net",
+   "name": "Swapno Network"
+  },
+  {
+   "url": "http://tajpata.com",
+   "name": "Tajpata"
+  },
+  {
+   "url": "http://tetraplex.net.bd",
+   "name": "Tetrasoft"
+  },
+  {
+   "url": "http://theintrovision.com"
+  },
+  {
+   "url": "http://timenai.com",
+   "name": "Speed Tech Online (Timenai)"
+  },
+  {
+   "url": "http://todayvisionbd.com",
+   "name": "Today Vision"
+  },
+  {
+   "url": "http://tokis.xyz",
+   "name": "Chittagong Multi Channel Limited"
+  },
+  {
+   "url": "http://tuhinenterprise.com",
+   "name": "Tuhin Enterprise"
+  },
+  {
+   "url": "http://tv.aliflailabd.com"
+  },
+  {
+   "url": "http://tv.anosbd.com"
+  },
+  {
+   "url": "http://tv.ayanmedia.net"
+  },
+  {
+   "url": "http://tv.basnetbd.com"
+  },
+  {
+   "url": "http://tv.ctgoz.com"
+  },
+  {
+   "url": "http://tv.dfn.net"
+  },
+  {
+   "url": "http://tv.dfnbd.net"
+  },
+  {
+   "url": "http://tv.flashnetbd.net"
+  },
+  {
+   "url": "http://tv.fn-bd.com"
+  },
+  {
+   "url": "http://tv.hitechisp.com/live-tv.html"
+  },
+  {
+   "url": "http://tv.iboxbd.online"
+  },
+  {
+   "url": "http://tv.khulnaflix.net"
+  },
+  {
+   "url": "http://tv.medialink24.net"
+  },
+  {
+   "url": "http://tv.mtbsl.com"
+  },
+  {
+   "url": "http://tv.mymoviebazar.net"
+  },
+  {
+   "url": "http://tv.nagordola.live"
+  },
+  {
+   "url": "http://tv.neobd.net"
+  },
+  {
+   "url": "http://tv.powernetbd.com"
+  },
+  {
+   "url": "http://tv.rangdhanu.live"
+  },
+  {
+   "url": "http://tv.satrong.live"
+  },
+  {
+   "url": "http://tv.sparklinkbd.com"
+  },
+  {
+   "url": "http://tv.tetrasoftbd.com"
+  },
+  {
+   "url": "http://tv.thunderbd.com"
+  },
+  {
+   "url": "http://tv2.ebox.live"
+  },
+  {
+   "url": "http://unique24.net",
+   "name": "Unique24 Dot Net"
+  },
+  {
+   "url": "http://uturnbd.com",
+   "name": "U-Turn Broadband"
+  },
+  {
+   "url": "http://uturnbd.live"
+  },
+  {
+   "url": "http://uturninternet.com",
+   "name": "U-Turn Internet Communication"
+  },
+  {
+   "url": "http://vdomela.com",
+   "name": "VDO mela"
+  },
+  {
+   "url": "http://videoelephantbd.com",
+   "name": "Ve Broadband Network"
+  },
+  {
+   "url": "http://ww1.alibabanetwork.net"
+  },
+  {
+   "url": "http://ww12.uniquedownloadbd.com"
+  },
+  {
+   "url": "http://www.29com.net",
+   "name": "29Communication"
+  },
+  {
+   "url": "http://www.a1cyberlinkbd.com",
+   "name": "A1Cyberlink"
+  },
+  {
+   "url": "http://www.activenetworkbd.com",
+   "name": "Active Network"
+  },
+  {
+   "url": "http://www.activenetworkbd.com/movieserver.php"
+  },
+  {
+   "url": "http://www.activenetworkbd.com/movieserverthree.php"
+  },
+  {
+   "url": "http://www.activenetworkbd.com/movieservertwo.php"
+  },
+  {
+   "url": "http://www.adharalo.com"
+  },
+  {
+   "url": "http://www.agcommunication.net",
+   "name": "Ag Communication"
+  },
+  {
+   "url": "http://www.alphabroadway.com",
+   "name": "Alphamediazone"
+  },
+  {
+   "url": "http://www.amaze-tv.com"
+  },
+  {
+   "url": "http://www.antbd.net",
+   "name": "Antaranga Dot Com Limited (Dhakamovie)"
+  },
+  {
+   "url": "http://www.arafnetbd.com",
+   "name": "Araf Net"
+  },
+  {
+   "url": "http://www.as-bd.net",
+   "name": "Automation System Internet"
+  },
+  {
+   "url": "http://www.asblink.net",
+   "name": "Asb Link Internet"
+  },
+  {
+   "url": "http://www.avabdnet.com",
+   "name": "Avabd Network"
+  },
+  {
+   "url": "http://www.bbl.net.bd",
+   "name": "Bengal Broadband Limited (Free Media)"
+  },
+  {
+   "url": "http://www.bdfun.club",
+   "name": "BD Fun"
+  },
+  {
+   "url": "http://www.bdlan.net",
+   "name": "Bdlan"
+  },
+  {
+   "url": "http://www.bdminternet.com",
+   "name": "Bdm Internet"
+  },
+  {
+   "url": "http://www.bdspeed.com"
+  },
+  {
+   "url": "http://www.beaconlink.net",
+   "name": "Beaconlink"
+  },
+  {
+   "url": "http://www.beeflix.biz",
+   "name": "Beeflix"
+  },
+  {
+   "url": "http://www.bhuiyan-online.com",
+   "name": "Bhuiyan Telecom"
+  },
+  {
+   "url": "http://www.binodonmela.net",
+   "name": "Amberit"
+  },
+  {
+   "url": "http://www.bitnetbd.com",
+   "name": "Bit Net Broadband"
+  },
+  {
+   "url": "http://www.bnet-bd.com",
+   "name": "Business Network (Ftpbd)"
+  },
+  {
+   "url": "http://www.bograonlinebd.com",
+   "name": "Bogra Online"
+  },
+  {
+   "url": "http://www.bolbd.net",
+   "name": "Baizid Online"
+  },
+  {
+   "url": "http://www.bolmovies.com",
+   "name": "Bolmovies"
+  },
+  {
+   "url": "http://www.bossbd.net",
+   "name": "Bossbd"
+  },
+  {
+   "url": "http://www.c1movies.com",
+   "name": "Cloudone Internet"
+  },
+  {
+   "url": "http://www.candybd.net",
+   "name": "Planet 3 Communication (Candybd)"
+  },
+  {
+   "url": "http://www.chillbd.net",
+   "name": "Unified Core Internet"
+  },
+  {
+   "url": "http://www.cinebioscope.com",
+   "name": "Cine Bioscope"
+  },
+  {
+   "url": "http://www.cinehub24.com",
+   "name": "Link3 Internet"
+  },
+  {
+   "url": "http://www.colbd.com",
+   "name": "Chittagong Online Limited"
+  },
+  {
+   "url": "http://www.come2speed.com",
+   "name": "Speed Tech Online"
+  },
+  {
+   "url": "http://www.ctgflix.com",
+   "name": "CTG Flix"
+  },
+  {
+   "url": "http://www.ctghall.com",
+   "name": "CTG Hall"
+  },
+  {
+   "url": "http://www.ctghub.com",
+   "name": "CTG Hub"
+  },
+  {
+   "url": "http://www.ctgstream.com",
+   "name": "E-Village Internet"
+  },
+  {
+   "url": "http://www.ctgtel.net",
+   "name": "Ctgtel"
+  },
+  {
+   "url": "http://www.cybernetcommunications.net",
+   "name": "Cyber Net Communications"
+  },
+  {
+   "url": "http://www.ddnbd.fun",
+   "name": "Digital Dot Net (Ctgmovies)"
+  },
+  {
+   "url": "http://www.dhakadownload.com",
+   "name": "Dhaka Download"
+  },
+  {
+   "url": "http://www.dhakamovie.com",
+   "name": "Dhaka Movie"
+  },
+  {
+   "url": "http://www.dnftpbd.com",
+   "name": "Dream Flix"
+  },
+  {
+   "url": "http://www.dotinternetbd.com",
+   "name": "Dot Internet"
+  },
+  {
+   "url": "http://www.durantonetworkbd.com",
+   "name": "Duranto Broadband Network"
+  },
+  {
+   "url": "http://www.ebox.live",
+   "name": "EBox"
+  },
+  {
+   "url": "http://www.ectlink.com",
+   "name": "Ectlink"
+  },
+  {
+   "url": "http://www.elaach.com",
+   "name": "Elaach"
+  },
+  {
+   "url": "http://www.enjoy.net.bd",
+   "name": "Enjoy Network"
+  },
+  {
+   "url": "http://www.evillagectg.com",
+   "name": "E-Village Internet"
+  },
+  {
+   "url": "http://www.evonetbd.com",
+   "name": "Evolution"
+  },
+  {
+   "url": "http://www.exordonline.com",
+   "name": "Exord Online (E-Box Live)"
+  },
+  {
+   "url": "http://www.flashnetbd.com"
+  },
+  {
+   "url": "http://www.fnet.com.bd",
+   "name": "Fibernet Network"
+  },
+  {
+   "url": "http://www.fnetctg.com/index.php/bdix-list",
+   "name": "Futurenet"
+  },
+  {
+   "url": "http://www.fnfbd.net",
+   "name": "Fnf Online Ctg"
+  },
+  {
+   "url": "http://www.fnfonlinebd.com",
+   "name": "Fnfonline"
+  },
+  {
+   "url": "http://www.focusonlinectg.com",
+   "name": "Focus Online"
+  },
+  {
+   "url": "http://www.freedomonlinebd.com",
+   "name": "Freedom Online"
+  },
+  {
+   "url": "http://www.freedownloadbd.com",
+   "name": "Freedownloadbd"
+  },
+  {
+   "url": "http://www.freemediabd.com",
+   "name": "Bengal Broadband Limited (Free Media)"
+  },
+  {
+   "url": "http://www.freemediabd.com/Home"
+  },
+  {
+   "url": "http://www.friendsonlinebd.com",
+   "name": "Friends Online"
+  },
+  {
+   "url": "http://www.funtimebd.com",
+   "name": "FunTimeBD"
+  },
+  {
+   "url": "http://www.furiousnet.net",
+   "name": "Furious Internet"
+  },
+  {
+   "url": "http://www.furiousnet.net/ftp",
+   "name": "Furious Net FTP"
+  },
+  {
+   "url": "http://www.futurenet-bd.com",
+   "name": "Future Net Solution"
+  },
+  {
+   "url": "http://www.geniousnet.com",
+   "name": "Genious Net"
+  },
+  {
+   "url": "http://www.hilsabd.com",
+   "name": "Hilsabd Broadband Network"
+  },
+  {
+   "url": "http://www.ibd.net.bd",
+   "name": "Ibd Communication"
+  },
+  {
+   "url": "http://www.icommunicationbd.net",
+   "name": "Icommunication Broadband (Ibox)"
+  },
+  {
+   "url": "http://www.intrepidbd.com",
+   "name": "Intepid Broadband Communication Company Limited"
+  },
+  {
+   "url": "http://www.itbasebd.com",
+   "name": "Itbase Isp"
+  },
+  {
+   "url": "http://www.itmandcommunication.com",
+   "name": "Itm And Communications"
+  },
+  {
+   "url": "http://www.jannatmirinternetservice.com",
+   "name": "Jmis Internet"
+  },
+  {
+   "url": "http://www.kalponik.net.bd"
+  },
+  {
+   "url": "http://www.kazinetwork.net",
+   "name": "Kazi Networks"
+  },
+  {
+   "url": "http://www.linkinnet.net",
+   "name": "Linkin Net"
+  },
+  {
+   "url": "http://www.mariumnetwork.com",
+   "name": "Marium Network"
+  },
+  {
+   "url": "http://www.megaplexbd.com",
+   "name": "Megaplex"
+  },
+  {
+   "url": "http://www.metaphornet.net",
+   "name": "Metaphor Internet"
+  },
+  {
+   "url": "http://www.mirpurtech.com",
+   "name": "Mirpur Tech Internet"
+  },
+  {
+   "url": "http://www.mixonbd.com",
+   "name": "Mixon Online"
+  },
+  {
+   "url": "http://www.moviemaja.net"
+  },
+  {
+   "url": "http://www.moviemaja.net/Data"
+  },
+  {
+   "url": "http://www.moviemela.live",
+   "name": "Future.Net (Moviemela)"
+  },
+  {
+   "url": "http://www.movieserver.net",
+   "name": "Movies by 4D"
+  },
+  {
+   "url": "http://www.mtnbd.net",
+   "name": "Mtn Broadband"
+  },
+  {
+   "url": "http://www.mycybernest.com",
+   "name": "Cybernest Network"
+  },
+  {
+   "url": "http://www.nagordola.com.bd",
+   "name": "Carnival Internet (Nagordola)"
+  },
+  {
+   "url": "http://www.naturalbd.com",
+   "name": "Natural BD"
+  },
+  {
+   "url": "http://www.neobd.net",
+   "name": "Netexpress Online"
+  },
+  {
+   "url": "http://www.net2bd.com",
+   "name": "Horizon & Associates Internet"
+  },
+  {
+   "url": "http://www.netcitybd.com",
+   "name": "Savar Netcity Internet"
+  },
+  {
+   "url": "http://www.netmatrixbd.com",
+   "name": "Netmatrix"
+  },
+  {
+   "url": "http://www.netonlinebd.com",
+   "name": "Net Online"
+  },
+  {
+   "url": "http://www.netplusbd.com",
+   "name": "Net Plus Online"
+  },
+  {
+   "url": "http://www.ntech-bd.com",
+   "name": "Ntech Communication"
+  },
+  {
+   "url": "http://www.oitbd.net",
+   "name": "Octatech Online"
+  },
+  {
+   "url": "http://www.oitbd.net/ftp",
+   "name": "Octatech Online"
+  },
+  {
+   "url": "http://www.onesky.com.bd",
+   "name": "One Net Communications Limited (Showtime)"
+  },
+  {
+   "url": "http://www.onnosomoy.com:8096",
+   "name": "Onnosomoy"
+  },
+  {
+   "url": "http://www.onnosomoy.com:8096/web/index.html"
+  },
+  {
+   "url": "http://www.plus.net.bd",
+   "name": "Plusnet Communication"
+  },
+  {
+   "url": "http://www.plusbox.tv"
+  },
+  {
+   "url": "http://www.poshbd.net",
+   "name": "Posh Internet"
+  },
+  {
+   "url": "http://www.prisma.net.bd",
+   "name": "Bengal Broadband Limited (Free Media)"
+  },
+  {
+   "url": "http://www.radiantbd.net",
+   "name": "Radiant Communication & Zero Internet"
+  },
+  {
+   "url": "http://www.rahulenterprise.com.bd",
+   "name": "Rahul Enterprise Internet"
+  },
+  {
+   "url": "http://www.rdconlinebd.net",
+   "name": "Rdc Online"
+  },
+  {
+   "url": "http://www.reignict.com.bd",
+   "name": "Reign Ict (Funtimebd)"
+  },
+  {
+   "url": "http://www.roarzone.info",
+   "name": "Roarzone"
+  },
+  {
+   "url": "http://www.saturninternetbd.com",
+   "name": "Saturn Internet"
+  },
+  {
+   "url": "http://www.showtimebd.com",
+   "name": "Showtime BD"
+  },
+  {
+   "url": "http://www.sktraders.net",
+   "name": "Sk Traders (Cinemabazer)"
+  },
+  {
+   "url": "http://www.skyinfoonline.net",
+   "name": "Skyinfo Online (Moviemaja)"
+  },
+  {
+   "url": "http://www.smartflix.digital",
+   "name": "Chittagong Online Limited"
+  },
+  {
+   "url": "http://www.smartnetltd.com",
+   "name": "Smartnet"
+  },
+  {
+   "url": "http://www.smartstudio.digital",
+   "name": "Chittagong Online Limited"
+  },
+  {
+   "url": "http://www.stargatebd.net",
+   "name": "Stargate Communications Limited (Starplexbd)"
+  },
+  {
+   "url": "http://www.starnetworkbd.com",
+   "name": "Star Network"
+  },
+  {
+   "url": "http://www.swiftnetbd.com",
+   "name": "Swiftnet"
+  },
+  {
+   "url": "http://www.tajpata.com"
+  },
+  {
+   "url": "http://www.takerhatwifi.com",
+   "name": "Takerhat Wifi"
+  },
+  {
+   "url": "http://www.theintrovisionbd.com",
+   "name": "Intro Vision"
+  },
+  {
+   "url": "http://www.timepassbd.live",
+   "name": "Skyview Online Limited (Timepassbd)"
+  },
+  {
+   "url": "http://www.tnetftp.com",
+   "name": "Tnet"
+  },
+  {
+   "url": "http://www.triangle.com.bd",
+   "name": "Triangle Services Limited (Elaach)"
+  },
+  {
+   "url": "http://www.tufan.live",
+   "name": "Tuhin Enterprise"
+  },
+  {
+   "url": "http://www.uniquedownloadbd.com",
+   "name": "Unique Internet"
+  },
+  {
+   "url": "http://www.uniqueonlinebd.com",
+   "name": "Uniqueonline"
+  },
+  {
+   "url": "http://www.univisionbd.net"
+  },
+  {
+   "url": "http://www.updatenetworkbd.com",
+   "name": "Update Network"
+  },
+  {
+   "url": "http://www.winneritbd.com",
+   "name": "Winnerit"
+  },
+  {
+   "url": "http://www.yournetcommunications.net",
+   "name": "Yournet Communication"
+  },
+  {
+   "url": "http://www.zerooneonline.net",
+   "name": "Zeroone Online (Ctgoz)"
+  },
+  {
+   "url": "http://www.zipcyber.com",
+   "name": "Zip Cyber"
+  },
+  {
+   "url": "http://www.zipnetbd.com",
+   "name": "Zip Net"
+  },
+  {
+   "url": "http://www.zxonlinebd.com",
+   "name": "Zx Online"
+  },
+  {
+   "url": "http://xenialbb.net",
+   "name": "Xenial Broadband"
+  },
+  {
+   "url": "http://xpress.ltd",
+   "name": "X-Press Technologies Limited (Naturalbd)"
+  },
+  {
+   "url": "http://zero4communication.com",
+   "name": "Zero 4 Communication"
+  },
+  {
+   "url": "http://zoomonline.com.bd",
+   "name": "Zoom Online"
+  },
+  {
+   "url": "https://10.16.100.244"
+  },
+  {
+   "url": "https://103.91.53.248",
+   "name": "Gaibandha Online"
+  },
+  {
+   "url": "https://15.1.1.1"
+  },
+  {
+   "url": "https://3rcommunications.com",
+   "name": "3Rcommunication"
+  },
+  {
+   "url": "https://abibd.com",
+   "name": "Achiever Broadband Internet"
+  },
+  {
+   "url": "https://activembd.com",
+   "name": "Active Multimedia"
+  },
+  {
+   "url": "https://activembd.com/internet/ftp-server",
+   "name": "Active Multimedia"
+  },
+  {
+   "url": "https://addanetwork.net",
+   "name": "Adda Network"
+  },
+  {
+   "url": "https://alifanet.com",
+   "name": "Alifanet"
+  },
+  {
+   "url": "https://allserver.yolasite.com",
+   "name": "Asian Network"
+  },
+  {
+   "url": "https://aniknetwork.net",
+   "name": "Anik Computer & Networking (Medialink24.Net)"
+  },
+  {
+   "url": "https://applelinkbd.net",
+   "name": "Applelink Internet"
+  },
+  {
+   "url": "https://arafnetbd.com"
+  },
+  {
+   "url": "https://asiannetworkbd.net",
+   "name": "Asian Network"
+  },
+  {
+   "url": "https://basnetbd.com",
+   "name": "Bas Network"
+  },
+  {
+   "url": "https://bdflixlive.com",
+   "name": "Bdflix Live"
+  },
+  {
+   "url": "https://bdix.com.bd/mainweb/list.html"
+  },
+  {
+   "url": "https://bdlan.net"
+  },
+  {
+   "url": "https://bhalukabroadband.com",
+   "name": "Bhaluka Broadband Internet"
+  },
+  {
+   "url": "https://binimoynet.com",
+   "name": "Binimoy Net"
+  },
+  {
+   "url": "https://bioscopelive.com",
+   "name": "Bioscope Live"
+  },
+  {
+   "url": "https://bondhuitbd.com",
+   "name": "Bondhuit Net"
+  },
+  {
+   "url": "https://bongobd.com",
+   "name": "BongoBD"
+  },
+  {
+   "url": "https://bonsaihd.live",
+   "name": "Bonsaihd"
+  },
+  {
+   "url": "https://btekbd.com"
+  },
+  {
+   "url": "https://carnival.com.bd",
+   "name": "Carnival Internet (Nagordola)"
+  },
+  {
+   "url": "https://ccn5050.wixsite.com/5050",
+   "name": "Chomok Cable Network"
+  },
+  {
+   "url": "https://ccnetbd.com",
+   "name": "Computer Complex Network (Jdix)"
+  },
+  {
+   "url": "https://circlenetworkbd.net",
+   "name": "Circle Network"
+  },
+  {
+   "url": "https://clickonlinebd.com",
+   "name": "Click Online"
+  },
+  {
+   "url": "https://cloud.plus.net.bd"
+  },
+  {
+   "url": "https://cnetworkbd.net",
+   "name": "Cnetwork"
+  },
+  {
+   "url": "https://crazyctg.com"
+  },
+  {
+   "url": "https://crazynetbd.com",
+   "name": "Crazynet"
+  },
+  {
+   "url": "https://ctgoz.com",
+   "name": "Smartonline"
+  },
+  {
+   "url": "https://cueclub.com.bd",
+   "name": "Cueclub Technology"
+  },
+  {
+   "url": "https://ddnbd.com",
+   "name": "Digital Dot Net (Ctgmovies)"
+  },
+  {
+   "url": "https://dekhobd.com",
+   "name": "Dekho"
+  },
+  {
+   "url": "https://deshnetbd.com",
+   "name": "Deshnet Broadband"
+  },
+  {
+   "url": "https://digitalbroadband.com.bd",
+   "name": "Digital Communcation"
+  },
+  {
+   "url": "https://ditbd.net",
+   "name": "Dit Net"
+  },
+  {
+   "url": "https://dnetbd.com",
+   "name": "Dnetbd"
+  },
+  {
+   "url": "https://dnetdrive.com",
+   "name": "Dnetbd"
+  },
+  {
+   "url": "https://dreamnetbd.com",
+   "name": "Dreamnet"
+  },
+  {
+   "url": "https://dreamnetbd.com/SERVER/FTP.html"
+  },
+  {
+   "url": "https://dreamnetbd.com/SERVER/FTP_2.html"
+  },
+  {
+   "url": "https://easyitbd.com",
+   "name": "Easyit"
+  },
+  {
+   "url": "https://ekushe.net",
+   "name": "Ekushe Net"
+  },
+  {
+   "url": "https://elaach.com"
+  },
+  {
+   "url": "https://epnetbd.com",
+   "name": "Empowering Net (Abcmovies)"
+  },
+  {
+   "url": "https://f4internetsolution.com",
+   "name": "F4 Internet Solutions"
+  },
+  {
+   "url": "https://fastnetbd.com",
+   "name": "Fastnet Bd"
+  },
+  {
+   "url": "https://fastnetbd.org",
+   "name": "Fastnet"
+  },
+  {
+   "url": "https://fastplex.net",
+   "name": "Fastnet Bd"
+  },
+  {
+   "url": "https://fiber.colbd.com",
+   "name": "Chittagong Online Limited"
+  },
+  {
+   "url": "https://fmnetworks.net",
+   "name": "Fm Network"
+  },
+  {
+   "url": "https://fnfonline.wixsite.com/fnfonline",
+   "name": "Fnfonline"
+  },
+  {
+   "url": "https://frcbd.net",
+   "name": "Frc Broadband Internet"
+  },
+  {
+   "url": "https://frcbd.xyz",
+   "name": "Frc Broadband Internet"
+  },
+  {
+   "url": "https://freemoviesfull.net",
+   "name": "Free Movies Full"
+  },
+  {
+   "url": "https://fti.com.bd",
+   "name": "Future Tech Internet"
+  },
+  {
+   "url": "https://ftp1.bdix.com.bd"
+  },
+  {
+   "url": "https://ftp2.bdix.com.bd"
+  },
+  {
+   "url": "https://ftp3.bdix.com.bd"
+  },
+  {
+   "url": "https://ftp4.bdix.com.bd"
+  },
+  {
+   "url": "https://ftp5.bdix.com.bd"
+  },
+  {
+   "url": "https://gazipurns.com",
+   "name": "Gazipur Network System"
+  },
+  {
+   "url": "https://gazipurns.webs.com",
+   "name": "Gazipur Network System"
+  },
+  {
+   "url": "https://gazitv.xyz"
+  },
+  {
+   "url": "https://genvideos.org",
+   "name": "Elite Communication (Justmovie)"
+  },
+  {
+   "url": "https://gk-network.net",
+   "name": "Gk Network"
+  },
+  {
+   "url": "https://goku.to/home",
+   "name": "Gocu"
+  },
+  {
+   "url": "https://greenbytes.net.bd",
+   "name": "Green Bytes"
+  },
+  {
+   "url": "https://greenbytes.net.bd/ftp-bdix",
+   "name": "Green Bytes"
+  },
+  {
+   "url": "https://hasikhushi.net",
+   "name": "Bdconnect.Net Limited (Hasikhushi)"
+  },
+  {
+   "url": "https://helloitbd.com",
+   "name": "Hello It"
+  },
+  {
+   "url": "https://helloitbd.com/category/all-server-list",
+   "name": "Hello It"
+  },
+  {
+   "url": "https://ibdplex.net",
+   "name": "City Online Limited (Ibdplex)"
+  },
+  {
+   "url": "https://ibds.net.bd"
+  },
+  {
+   "url": "https://iboxbd.club",
+   "name": "Icommunication Broadband (Ibox)"
+  },
+  {
+   "url": "https://icc.com.bd",
+   "name": "Icc Communication Limited"
+  },
+  {
+   "url": "https://iccfios.net",
+   "name": "Icc Communication Limited"
+  },
+  {
+   "url": "https://icctalk.com",
+   "name": "Icc Communication Limited"
+  },
+  {
+   "url": "https://ifra.network",
+   "name": "Ifra Network"
+  },
+  {
+   "url": "https://inetisp.net",
+   "name": "Inet"
+  },
+  {
+   "url": "https://infointernetservice.com",
+   "name": "Info Internet Service"
+  },
+  {
+   "url": "https://infolinkbd.com",
+   "name": "Infolink"
+  },
+  {
+   "url": "https://inspirebroadband.net",
+   "name": "Inspire Broadband (Ihub)"
+  },
+  {
+   "url": "https://internetzonebd.com",
+   "name": "Internet Zone"
+  },
+  {
+   "url": "https://iptv.jadoodigital.com"
+  },
+  {
+   "url": "https://iptv.ksnetworkbd.com"
+  },
+  {
+   "url": "https://iptv.race.net.bd"
+  },
+  {
+   "url": "https://ismart.net.bd",
+   "name": "Ismart Broadband"
+  },
+  {
+   "url": "https://itnetzone.com",
+   "name": "Itnetzone"
+  },
+  {
+   "url": "https://jellyfin.hasikhushi.net"
+  },
+  {
+   "url": "https://jhenuk.net",
+   "name": "Jhenuk Dot Net"
+  },
+  {
+   "url": "https://jonycable.com",
+   "name": "Jonycable Network"
+  },
+  {
+   "url": "https://kawsarit.net",
+   "name": "Kawsar It"
+  },
+  {
+   "url": "https://kbnonlinebd.net",
+   "name": "Kbn Online"
+  },
+  {
+   "url": "https://khulnanet24.com",
+   "name": "Khulna Net 24"
+  },
+  {
+   "url": "https://kloud.com.bd",
+   "name": "Kloud Technologies Limited"
+  },
+  {
+   "url": "https://kmnbd.net",
+   "name": "Km Network"
+  },
+  {
+   "url": "https://ksnetworkbd.com",
+   "name": "Ks Network Limited (Wow Movie Zone)"
+  },
+  {
+   "url": "https://linktech.net.bd",
+   "name": "Link Technologies"
+  },
+  {
+   "url": "https://mahirbd.com"
+  },
+  {
+   "url": "https://mahirbd.com/media.php"
+  },
+  {
+   "url": "https://manetbd.com",
+   "name": "Ma Network"
+  },
+  {
+   "url": "https://masternetbd.net",
+   "name": "Master Net"
+  },
+  {
+   "url": "https://maxnetbd.com",
+   "name": "Xplore Net"
+  },
+  {
+   "url": "https://media.bdix.com.bd"
+  },
+  {
+   "url": "https://mediaonlinebd.com",
+   "name": "Media Online (Moviebazer)"
+  },
+  {
+   "url": "https://megaspeednet.com",
+   "name": "Mega Speed Net"
+  },
+  {
+   "url": "https://microlinkbd.net",
+   "name": "Microlink Technology"
+  },
+  {
+   "url": "https://mlsbd.co",
+   "name": "Mlsbd"
+  },
+  {
+   "url": "https://mlwbd.mobi",
+   "name": "Mlwbd"
+  },
+  {
+   "url": "https://mlwbd.pw"
+  },
+  {
+   "url": "https://moghbazar.net",
+   "name": "Moghbazer Dot Net"
+  },
+  {
+   "url": "https://mojaloss.net"
+  },
+  {
+   "url": "https://moon2tv.webs.com",
+   "name": "Moon Cable Tv"
+  },
+  {
+   "url": "https://movie.bdix.com.bd"
+  },
+  {
+   "url": "https://movie4kto.net",
+   "name": "Movie4K to"
+  },
+  {
+   "url": "https://movieboxbd.com"
+  },
+  {
+   "url": "https://moviefreak.xyz",
+   "name": "Moviefreak"
+  },
+  {
+   "url": "https://moviescounterhd.club",
+   "name": "Moviecounter"
+  },
+  {
+   "url": "https://movieshd.watch",
+   "name": "MoviesHD Watch"
+  },
+  {
+   "url": "https://msmonlinebd.com",
+   "name": "Msm Online"
+  },
+  {
+   "url": "https://mymoviebazar.net/movies"
+  },
+  {
+   "url": "https://mytlinkbd.net",
+   "name": "Tlink Communication"
+  },
+  {
+   "url": "https://netcafe-bd.com",
+   "name": "Net Cafe"
+  },
+  {
+   "url": "https://netcomisp.net",
+   "name": "Netcom Internet"
+  },
+  {
+   "url": "https://netpoint.com.bd",
+   "name": "Net-Pointbd"
+  },
+  {
+   "url": "https://new.circleftp.net"
+  },
+  {
+   "url": "https://nis.com.bd",
+   "name": "Net It Solution"
+  },
+  {
+   "url": "https://onsbd.net",
+   "name": "Ons"
+  },
+  {
+   "url": "https://pastebin.com/VpXpmMjQ",
+   "name": "Icc Communication Limited"
+  },
+  {
+   "url": "https://piay.iflix.com",
+   "name": "iflix"
+  },
+  {
+   "url": "https://planet3communication.com",
+   "name": "Planet 3 Communication (Candybd)"
+  },
+  {
+   "url": "https://play.roarmediazone.com",
+   "name": "RoarZone Exclusive FTP"
+  },
+  {
+   "url": "https://presslinkbd.net",
+   "name": "Press Link Communication"
+  },
+  {
+   "url": "https://progotiit.com",
+   "name": "Progoti It"
+  },
+  {
+   "url": "https://quetelbd.net",
+   "name": "Quetelbd Internet"
+  },
+  {
+   "url": "https://ranonline.com.bd",
+   "name": "Ran Online"
+  },
+  {
+   "url": "https://rapidnetbd.com"
+  },
+  {
+   "url": "https://rapidnetbd.com/FTP.html"
+  },
+  {
+   "url": "https://realstation.live",
+   "name": "Realstation Broadband"
+  },
+  {
+   "url": "https://rlcafenet.com",
+   "name": "Rl Cafe Net"
+  },
+  {
+   "url": "https://rodelaonlinebd.com",
+   "name": "Rodela Online"
+  },
+  {
+   "url": "https://rsnetbd.com",
+   "name": "Rs Internet"
+  },
+  {
+   "url": "https://s-netisp.com",
+   "name": "S-Net"
+  },
+  {
+   "url": "https://salamonline.com.bd",
+   "name": "Salam Online"
+  },
+  {
+   "url": "https://sambd.com",
+   "name": "Sam Online"
+  },
+  {
+   "url": "https://samftp.com",
+   "name": "Sam Online"
+  },
+  {
+   "url": "https://sardernet.com",
+   "name": "Sarder Communications"
+  },
+  {
+   "url": "https://scubenetworkbd.com",
+   "name": "Sarker Cable Network"
+  },
+  {
+   "url": "https://skynetonlinebd.net",
+   "name": "Skynet Online"
+  },
+  {
+   "url": "https://slnisp.com.bd",
+   "name": "Skylinknet"
+  },
+  {
+   "url": "https://snsbd.net",
+   "name": "Sns Broadband Network"
+  },
+  {
+   "url": "https://sparklinkbd.com",
+   "name": "Sparklink"
+  },
+  {
+   "url": "https://sparknetbd.com",
+   "name": "Sparknet"
+  },
+  {
+   "url": "https://speedlinkbd.com",
+   "name": "Speed Link Broadband Internet"
+  },
+  {
+   "url": "https://speednetkhulna.com",
+   "name": "Speednet Khulna"
+  },
+  {
+   "url": "https://speedo.net.bd",
+   "name": "Speedo Net"
+  },
+  {
+   "url": "https://srnetworks.webs.com",
+   "name": "Sr Networks"
+  },
+  {
+   "url": "https://srnetworks.webs.com/ftp-live-tv",
+   "name": "Sr Networks"
+  },
+  {
+   "url": "https://ssonlinebd.com",
+   "name": "Ss Online"
+  },
+  {
+   "url": "https://staronline.com.bd",
+   "name": "Staronline"
+  },
+  {
+   "url": "https://storage.sunplex.net",
+   "name": "Vision Technologies Limited (Sunplex)"
+  },
+  {
+   "url": "https://sunonlinebd.com",
+   "name": "Sun Online (Surzomama)"
+  },
+  {
+   "url": "https://sunplex.net",
+   "name": "Vision Technologies Limited (Sunplex)"
+  },
+  {
+   "url": "https://superlinkbd.xyz",
+   "name": "Superlink It Solution"
+  },
+  {
+   "url": "https://supernetbd.com",
+   "name": "Supernet"
+  },
+  {
+   "url": "https://taltola.net",
+   "name": "Taltola Net"
+  },
+  {
+   "url": "https://talukdernet.com",
+   "name": "Talukder Net"
+  },
+  {
+   "url": "https://the-potato.net",
+   "name": "Potato Internet"
+  },
+  {
+   "url": "https://tnetwork.com.bd",
+   "name": "T-Network"
+  },
+  {
+   "url": "https://touchonline.net.bd",
+   "name": "Touch Online"
+  },
+  {
+   "url": "https://tsports.site"
+  },
+  {
+   "url": "https://tv.nbox.live"
+  },
+  {
+   "url": "https://tv.rangdhanu.live"
+  },
+  {
+   "url": "https://uniquenetbd.com",
+   "name": "Unique Internet"
+  },
+  {
+   "url": "https://velocity.net.bd",
+   "name": "Velocity Internet"
+  },
+  {
+   "url": "https://visiontechnologiesltd.com",
+   "name": "Vision Technologies Limited (Sunplex)"
+  },
+  {
+   "url": "https://webrangers.net",
+   "name": "Webrangers Net"
+  },
+  {
+   "url": "https://www.1netbd.com",
+   "name": "One Net Communications Limited (Showtime)"
+  },
+  {
+   "url": "https://www.4gnetworkbd.com",
+   "name": "4G Network"
+  },
+  {
+   "url": "https://www.abnctg.net",
+   "name": "Abn Internet"
+  },
+  {
+   "url": "https://www.alibabanetwork.net",
+   "name": "Alibaba Network"
+  },
+  {
+   "url": "https://www.anosbd.com",
+   "name": "Aftab Nagar Online Service"
+  },
+  {
+   "url": "https://www.anosbd.com/ftp",
+   "name": "Aftab Nagar Online Service"
+  },
+  {
+   "url": "https://www.antbd.com",
+   "name": "Antaranga Dot Com Limited (Dhakamovie)"
+  },
+  {
+   "url": "https://www.applenetbd.com",
+   "name": "Applenet Broadband"
+  },
+  {
+   "url": "https://www.bd7hub.net"
+  },
+  {
+   "url": "https://www.bdconnectctg.net",
+   "name": "Bdconnect.Net Limited (Hasikhushi)"
+  },
+  {
+   "url": "https://www.bdlan.net"
+  },
+  {
+   "url": "https://www.bmnetworkbd.tk",
+   "name": "Bm Network"
+  },
+  {
+   "url": "https://www.bonsaihd.fun",
+   "name": "Bonsai HD"
+  },
+  {
+   "url": "https://www.briskinternet.com",
+   "name": "Brisk Systems Internet"
+  },
+  {
+   "url": "https://www.businesszone.com.bd",
+   "name": "Business Zone Limited"
+  },
+  {
+   "url": "https://www.citechco.net",
+   "name": "Grameen Cybernet Limited (Moviehub)"
+  },
+  {
+   "url": "https://www.citycomnetwork.com.bd",
+   "name": "Citycom Network (Citycloud)"
+  },
+  {
+   "url": "https://www.citynet.live",
+   "name": "Citynet Internet"
+  },
+  {
+   "url": "https://www.cityonlinebd.net",
+   "name": "City Online Limited (Ibdplex)"
+  },
+  {
+   "url": "https://www.cmclbd.com",
+   "name": "Chittagong Multi Channel Limited"
+  },
+  {
+   "url": "https://www.cogentbroadband.net",
+   "name": "Cogent Broadband (Khulnaflix)"
+  },
+  {
+   "url": "https://www.ctghub.com",
+   "name": "Velocity Internet"
+  },
+  {
+   "url": "https://www.cybernetbd.com",
+   "name": "Cyber Net"
+  },
+  {
+   "url": "https://www.cygnusall.com",
+   "name": "Cygnus.Net"
+  },
+  {
+   "url": "https://www.daulatpuronline.com",
+   "name": "Daulatpur Online (Khulnaplex)"
+  },
+  {
+   "url": "https://www.dfnbd.net",
+   "name": "Dhaka Fiber Net"
+  },
+  {
+   "url": "https://www.didarit.com",
+   "name": "Didar It"
+  },
+  {
+   "url": "https://www.discoverynetbd.com",
+   "name": "Discovery Internet"
+  },
+  {
+   "url": "https://www.dolyitcorner.net",
+   "name": "Doly It Corner"
+  },
+  {
+   "url": "https://www.dreamonlinebd.com"
+  },
+  {
+   "url": "https://www.elite.net.bd",
+   "name": "Elite Communication (Justmovie)"
+  },
+  {
+   "url": "https://www.fastcyber.net",
+   "name": "Fastcyber Network"
+  },
+  {
+   "url": "https://www.flixjar.com",
+   "name": "Flixjar"
+  },
+  {
+   "url": "https://www.flynetbd.com",
+   "name": "Flynet Internet"
+  },
+  {
+   "url": "https://www.gnetinternet.com",
+   "name": "Gnet Internet"
+  },
+  {
+   "url": "https://www.gnetworkbd.com",
+   "name": "Galaxy Network"
+  },
+  {
+   "url": "https://www.gungchil.net",
+   "name": "Gungchil Broadband Internet"
+  },
+  {
+   "url": "https://www.hkonline.com.bd",
+   "name": "Hk Online"
+  },
+  {
+   "url": "https://www.iflix.com",
+   "name": "Iflix"
+  },
+  {
+   "url": "https://www.iranetbd.com",
+   "name": "Iranet"
+  },
+  {
+   "url": "https://www.itcnbd.com",
+   "name": "It Connection"
+  },
+  {
+   "url": "https://www.jananibd.com",
+   "name": "Janani Technology"
+  },
+  {
+   "url": "https://www.lizaonlinebd.com",
+   "name": "Liza Online"
+  },
+  {
+   "url": "https://www.manikdicommunication.com",
+   "name": "Manikdi Communication"
+  },
+  {
+   "url": "https://www.mayasoftbd.net",
+   "name": "Mayasoft"
+  },
+  {
+   "url": "https://www.mazedanetworks.net",
+   "name": "Mazeda Network"
+  },
+  {
+   "url": "https://www.mcnbd.com",
+   "name": "Millennium Computers & Network"
+  },
+  {
+   "url": "https://www.mojaloss.stream",
+   "name": "Moja Loss"
+  },
+  {
+   "url": "https://www.mojarftp.com",
+   "name": "Mojar FTP"
+  },
+  {
+   "url": "https://www.naturalbd.com"
+  },
+  {
+   "url": "https://www.netathomebd.com",
+   "name": "Netathomebd"
+  },
+  {
+   "url": "https://www.netconnectbd.com",
+   "name": "Net Connect"
+  },
+  {
+   "url": "https://www.netinfobd.com"
+  },
+  {
+   "url": "https://www.novusnetworkbd.com",
+   "name": "Novus Network"
+  },
+  {
+   "url": "https://www.okay.net.bd",
+   "name": "Ok Network & Communications"
+  },
+  {
+   "url": "https://www.powernetbd.com",
+   "name": "Powernet"
+  },
+  {
+   "url": "https://www.race.net.bd",
+   "name": "Race Online Limited (Moviedom & Moviehaat)"
+  },
+  {
+   "url": "https://www.radisson-bd.net",
+   "name": "Radisson Technologies (Flixhub)"
+  },
+  {
+   "url": "https://www.rainbowd.net",
+   "name": "Rainbow D Net"
+  },
+  {
+   "url": "https://www.rainbownetworkbd.com",
+   "name": "Rainbow Network"
+  },
+  {
+   "url": "https://www.rangdhanu.live",
+   "name": "Rangdhanu Live"
+  },
+  {
+   "url": "https://www.rapid.net.bd",
+   "name": "Rapidnet"
+  },
+  {
+   "url": "https://www.runwaybroadband.com/media-server",
+   "name": "Runway Broadband"
+  },
+  {
+   "url": "https://www.sknetcity.com",
+   "name": "Sknetcity"
+  },
+  {
+   "url": "https://www.skybizbd.net",
+   "name": "Skybiz"
+  },
+  {
+   "url": "https://www.skylinectg.com",
+   "name": "Skyline Broadband"
+  },
+  {
+   "url": "https://www.skynet.com.bd",
+   "name": "Skynet Broadband Service"
+  },
+  {
+   "url": "https://www.skynet.com.bd/ftp"
+  },
+  {
+   "url": "https://www.skynetbd.net",
+   "name": "Skynet"
+  },
+  {
+   "url": "https://www.skynetchowmuhani.com",
+   "name": "Skynet Chowmuhani"
+  },
+  {
+   "url": "https://www.smiritycable.com",
+   "name": "Smirity Cable"
+  },
+  {
+   "url": "https://www.smritycable.com",
+   "name": "Smrity Cable"
+  },
+  {
+   "url": "https://www.speedplusisp.net/mainweb/index.html",
+   "name": "Speed Plus Internet"
+  },
+  {
+   "url": "https://www.ssaliisp.net",
+   "name": "S.S Ali & Co. Isp"
+  },
+  {
+   "url": "https://www.sync.net.bd",
+   "name": "Saltsync Limited"
+  },
+  {
+   "url": "https://www.tetrasoftbd.com",
+   "name": "Tetrasoft"
+  },
+  {
+   "url": "https://www.thenetheads.com",
+   "name": "The Net Heads"
+  },
+  {
+   "url": "https://www.vcbd.net",
+   "name": "Virtual Communication"
+  },
+  {
+   "url": "https://www.vibebd.com",
+   "name": "Vibe Internet"
+  },
+  {
+   "url": "https://www.wetube.com.bd",
+   "name": "Wetube Network"
+  },
+  {
+   "url": "https://www.worldbd.net",
+   "name": "World Communication Internet"
+  },
+  {
+   "url": "https://www.xplorenetbd.com",
+   "name": "Xplore Net"
+  },
+  {
+   "url": "https://www.yellownetbd.com",
+   "name": "Yellow Net"
+  },
+  {
+   "url": "https://www.yellownetbd.com/ftp",
+   "name": "Yellow Net"
+  },
+  {
+   "url": "https://www1.putlockers.cafe",
+   "name": "Put Lockers"
+  },
+  {
+   "url": "https://www6.fmovies.se",
+   "name": "FMovies"
+  },
+  {
+   "url": "https://yesnetcommunication.com",
+   "name": "Yesnet Communication"
+  },
+  {
+   "url": "https://zoomonlinebd.net",
+   "name": "Zoom Online Net"
+  }
+ ]
+}
