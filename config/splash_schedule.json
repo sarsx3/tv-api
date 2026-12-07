@@ -1,5 +1,5 @@
 {
-  "_readme": "Place at config/splash_schedule.json in the repo. Splash designs are Lottie files in splash/. Title and sub are drawn by the app (Flutter Text) from params. style = eid | victory | newyear. Use {year} in text for the year. Text changes need no version bump; bump version only when the Lottie file itself changes. No active event and default disabled = plain black splash. IMPORTANT: start and end are BOTH inclusive. An event runs from 00:00 on the start date to 23:59 on the end date (timezone below). For a one-day event set start and end to the same date.",
+  "_readme": "Place at config/splash_schedule.json in the repo. Splash designs are Lottie files in splash/. Title and sub are drawn by the app (Flutter Text) from params. style = eid | victory | newyear | christmas. Use {year} in text for the year. Text changes need no version bump; bump version only when the Lottie file itself changes. No active event and default disabled = plain black splash. IMPORTANT: start and end are BOTH inclusive. An event runs from 00:00 on the start date to 23:59 on the end date (timezone below). For a one-day event set start and end to the same date.",
   "enabled": true,
   "timezone": "+06:00",
   "load_budget_ms": 3000,
@@ -18,6 +18,17 @@
       "end": "02-15",
       "priority": 10,
       "file": "splash/winter.json",
+      "version": 1
+    },
+    {
+      "id": "december-memorial",
+      "_note": "Whole month of December, 1 Dec to 31 Dec. Priority 20 beats winter-dark but loses to Victory Day, Christmas and New Year.",
+      "enabled": true,
+      "yearly": true,
+      "start": "12-01",
+      "end": "12-31",
+      "priority": 20,
+      "file": "splash/winter_memorial.json",
       "version": 1
     },
     {
@@ -49,6 +60,22 @@
         "style": "victory",
         "title": "Victory Day",
         "sub": "16 December"
+      }
+    },
+    {
+      "id": "christmas",
+      "enabled": true,
+      "yearly": true,
+      "start": "12-25",
+      "end": "12-25",
+      "priority": 60,
+      "file": "splash/christmas.json",
+      "version": 1,
+      "params": {
+        "style": "christmas",
+        "title": "Merry Christmas",
+        "title_size": 40,
+        "sub": "25 December"
       }
     },
     {
