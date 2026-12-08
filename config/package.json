@@ -1,3 +1,4 @@
+
 {
   "updatedAt": "2026-09-15",
   "packages": [
@@ -46,6 +47,42 @@
       "currency": "BDT",
       "discountPercent": 73.33,
       "popular": true,
+      "features": [
+        "Unlock Premium Online Playlists",
+        "Enjoy a completely Ad-Free experience across the app",
+        "Add Premium Playlists from the Flashify Community",
+        "Enjoy an Ad-Free Community experience",
+        "Get VIP Priority Support",
+        "Create and customize your own playlists"
+      ]
+    },
+    {
+      "id": "six_months",
+      "name": "6 Months Plan",
+      "durationDays": 180,
+      "price": 160,
+      "originalPrice": 600,
+      "currency": "BDT",
+      "discountPercent": 73.33,
+      "popular": false,
+      "features": [
+        "Unlock Premium Online Playlists",
+        "Enjoy a completely Ad-Free experience across the app",
+        "Add Premium Playlists from the Flashify Community",
+        "Enjoy an Ad-Free Community experience",
+        "Get VIP Priority Support",
+        "Create and customize your own playlists"
+      ]
+    },
+    {
+      "id": "yearly",
+      "name": "1 Year Plan",
+      "durationDays": 365,
+      "price": 320,
+      "originalPrice": 1200,
+      "currency": "BDT",
+      "discountPercent": 73.33,
+      "popular": false,
       "features": [
         "Unlock Premium Online Playlists",
         "Enjoy a completely Ad-Free experience across the app",
